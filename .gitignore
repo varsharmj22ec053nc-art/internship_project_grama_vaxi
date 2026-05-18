@@ -1,0 +1,11 @@
+# Gradle and Android generated files
+.gradle/
+build/
+app/build/
+
+# Android Studio local state
+.idea/
+*.iml
+
+# Machine-local Android SDK path
+local.properties

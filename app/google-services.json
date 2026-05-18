@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "987492060945",
+    "project_id": "grama-vaxi-4bc97",
+    "storage_bucket": "grama-vaxi-4bc97.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:987492060945:android:9f2d396581c56f35a406b0",
+        "android_client_info": {
+          "package_name": "com.example.grama_vaxi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC25WTj11ukVZX7GjTm-ho9HEZaIi5qSy8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
